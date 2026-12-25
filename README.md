@@ -25,9 +25,9 @@ Each model is trained on three speeds and tested on the fourth. Every experiment
 Accuracies are averages over the 10 seeds.
 
 - MSK-1DCNN with 6 shape features has the best average accuracy over the four speeds (82.92%). The CNN with 11 features is very close (82.60%).
-- Adding statistical features changes the average accuracy of each model by less than 1 percentage point.
+- Adding statistical features gives no clear gain. It changes the average accuracy by between -1.3 and +1.0 percentage points, depending on the model.
 - 5 Hz is the hardest unseen speed for all models except the VibFM-inspired Transformer, which has the most trouble with 30 Hz.
-- At 5 Hz, the VibFM-inspired Transformer reaches 68.03%. It is the only model above the vibration-only baseline of the reference paper (63.87%), although the experimental setups may differ.
+- At 5 Hz, the VibFM-inspired Transformer reaches 68.03% using the signal only. It is the only model above the vibration-only baseline of the reference paper (63.87%), although the experimental setups may differ.
 - No model is the best at every speed.
 
 ## Repository Structure
