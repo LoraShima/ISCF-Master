@@ -1,0 +1,2 @@
+Task,Speed (Hz),Seed,Best Epoch,Train Loss,Train Accuracy (%),Val Loss,Val Accuracy (%),Test Loss,Test Accuracy (%),Training Time (s)
+9,5,0,4,0.0992318857756872,99.60317460317461,0.08561912415519593,100.0,1.425265908241272,40.476190476190474,0.801842212677002
